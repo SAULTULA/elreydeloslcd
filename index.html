@@ -76,19 +76,6 @@
           <li class="nav__item">
             <a href="#servicios" class="nav__link">Servicios</a>
           </li>
-          <li class="nav__item nav__item--has-dropdown">
-            <a href="#productos" class="nav__link">
-              Productos
-              <span class="nav__caret" aria-hidden="true">▾</span>
-            </a>
-            <ul class="nav__dropdown" aria-label="Subcategorías de productos">
-              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Placas Main">Placas Main</button></li>
-              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Placas T con">Placas T con</button></li>
-              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Fuentes">Fuentes</button></li>
-              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Barras de Led">Barras de Led</button></li>
-              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Tiras de Led">Tiras de Led</button></li>
-            </ul>
-          </li>
           <li class="nav__item">
             <a href="#contacto" class="nav__link">Contacto</a>
           </li>
@@ -124,8 +111,13 @@
             <a href="#contacto" class="button button--gold">
               Solicitar presupuesto sin cargo
             </a>
-            <a href="#productos" class="button button--outline-light">
-              Ver productos →
+            <a
+              href="https://wa.me/5491165796507?text=Hola%20El%20Rey%20de%20los%20LCD%2C%20quiero%20hacer%20una%20consulta."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button--outline-light"
+            >
+              Escribir por WhatsApp
             </a>
           </div>
         </div>
@@ -206,13 +198,18 @@
               Venta al gremio de placas Main, T-Con, Fuentes, Barras de LED y Tiras de LED. Más de 500 artículos publicados y +100 ventas concretadas bajo la cuenta <strong>ELREYDELOSLCD</strong>.
             </p>
             <ul class="path-card__list">
-              <li>Búsqueda rápida por código exacto de placa o modelo de TV.</li>
+              <li>Placas Main, Placas T-Con, Fuentes, Barras y Tiras de LED.</li>
               <li>Piezas revisadas en banco de pruebas antes de entregar.</li>
-              <li>Consulta directa por WhatsApp con código prearmado.</li>
+              <li>Consultá disponibilidad y precio directo por WhatsApp.</li>
             </ul>
             <div class="path-card__footer">
-              <a href="#productos" class="button button--gold">
-                Ir al buscador de placas
+              <a
+                href="https://wa.me/5491165796507?text=Hola%20El%20Rey%20de%20los%20LCD%2C%20consulto%20disponibilidad%20por%20un%20repuesto%20o%20placa."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button--gold"
+              >
+                Consultar repuesto por WhatsApp
               </a>
             </div>
           </article>
@@ -236,88 +233,6 @@
               <span class="lab-banner__metric-label">Estaciones de soldado</span>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Catalog & Search Section -->
-    <section class="section" id="productos">
-      <div class="container">
-        <header class="section__header section__header--split">
-          <div>
-            <span class="section__kicker">CATÁLOGO DE PRODUCTOS</span>
-            <h2 class="section__title">Encontrá aquí el producto que estás buscando</h2>
-          </div>
-          <div class="ml-badge">
-            <span class="ml-badge__label">Cuenta MercadoLibre:</span>
-            <strong class="ml-badge__name">ELREYDELOSLCD</strong>
-            <span class="ml-badge__meta">+500 publicados · +100 ventas</span>
-          </div>
-        </header>
-
-        <!-- Guild / Sales Conditions Notice (from info.md) -->
-        <aside class="conditions-alert" aria-label="Condiciones de venta y gremio">
-          <div class="conditions-alert__icon" aria-hidden="true">!</div>
-          <div class="conditions-alert__body">
-            <h3 class="conditions-alert__title">Condiciones de venta al gremio y repuestos</h3>
-            <p class="conditions-alert__text">
-              Todos nuestros repuestos son probados en laboratorio. Como suelen ser piezas únicas recuperadas o específicas por versión de panel, <strong>verificá siempre el código de placa, conectores y foto</strong> antes de encargar. Retiro en Morón o envíos coordinados por WhatsApp.
-            </p>
-          </div>
-        </aside>
-
-        <!-- Filter & Search Controls -->
-        <div class="catalog-controls">
-          <div class="catalog-controls__search-wrap">
-            <label for="catalogSearch" class="catalog-controls__label">Buscá por código de placa o modelo de TV</label>
-            <input
-              id="catalogSearch"
-              type="search"
-              class="catalog-controls__input"
-              placeholder="Ej: UN32J4000, BN41, 32m100digitun, 50pud6654/77..."
-            />
-          </div>
-
-          <a
-            id="directWaLookup"
-            href="https://wa.me/5491165796507?text=Hola%20El%20Rey%20de%20los%20LCD%2C%20consulto%20disponibilidad%20y%20precio%20de%20un%20repuesto."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="button button--whatsapp catalog-controls__wa-btn"
-          >
-            Consultar código por WhatsApp
-          </a>
-        </div>
-
-        <!-- Category Tabs -->
-        <div class="category-tabs" role="tablist" aria-label="Categorías de repuestos">
-          <button type="button" class="category-tabs__btn category-tabs__btn--active" data-category="Todas" role="tab" aria-selected="true">
-            Todas
-          </button>
-          <button type="button" class="category-tabs__btn" data-category="Placas Main" role="tab" aria-selected="false">
-            Placas Main
-          </button>
-          <button type="button" class="category-tabs__btn" data-category="Placas T con" role="tab" aria-selected="false">
-            Placas T con
-          </button>
-          <button type="button" class="category-tabs__btn" data-category="Fuentes" role="tab" aria-selected="false">
-            Fuentes
-          </button>
-          <button type="button" class="category-tabs__btn" data-category="Barras de Led" role="tab" aria-selected="false">
-            Barras de Led
-          </button>
-          <button type="button" class="category-tabs__btn" data-category="Tiras de Led" role="tab" aria-selected="false">
-            Tiras de Led
-          </button>
-        </div>
-
-        <div class="catalog-status" id="catalogStatus" aria-live="polite">
-          Mostrando todos los repuestos disponibles
-        </div>
-
-        <!-- Product Grid -->
-        <div class="product-grid" id="productGrid">
-          <!-- Rendered dynamically by app.js -->
         </div>
       </div>
     </section>
@@ -416,12 +331,6 @@
             >
               Abrir en Google Maps
             </a>
-            <a
-              href="#productos"
-              class="button button--outline-light"
-            >
-              Consultar por una placa
-            </a>
           </div>
         </div>
 
@@ -476,7 +385,6 @@
       <nav class="footer__nav" aria-label="Enlaces del pie de página">
         <a href="#inicio" class="footer__link">Inicio</a>
         <a href="#servicios" class="footer__link">Servicios</a>
-        <a href="#productos" class="footer__link">Productos</a>
         <a href="#contacto" class="footer__link">Contacto</a>
       </nav>
     </div>
