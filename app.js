@@ -113,12 +113,11 @@
 
   let activeCategory = "Todas";
   let searchQuery = "";
-  let priceFilter = "all";
 
   const productGrid = document.getElementById("productGrid");
   const catalogStatus = document.getElementById("catalogStatus");
   const catalogSearch = document.getElementById("catalogSearch");
-  const priceSelect = document.getElementById("priceFilter");
+  const directWaLookup = document.getElementById("directWaLookup");
   const categoryButtons = document.querySelectorAll("[data-category]");
   const dropdownCategoryButtons = document.querySelectorAll("[data-category-jump]");
   const heroSearchForm = document.getElementById("heroSearchForm");
@@ -128,22 +127,22 @@
   const contactForm = document.getElementById("contactForm");
   const contactFeedback = document.getElementById("contactFeedback");
 
-  function formatARS(value) {
-    return new Intl.NumberFormat("es-AR", {
-      style: "currency",
-      currency: "ARS",
-      maximumFractionDigits: 0,
-    }).format(value);
-  }
-
   function buildWhatsAppUrl(message) {
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  function updateDirectWaButton() {
+    const query = searchQuery.trim();
+    const message = query
+      ? `Hola El Rey de los LCD, consulto disponibilidad y precio por el repuesto / modelo: ${query}.`
+      : "Hola El Rey de los LCD, consulto disponibilidad y precio de un repuesto.";
+    directWaLookup.href = buildWhatsAppUrl(message);
   }
 
   function getFilteredProducts() {
     const query = searchQuery.trim().toLowerCase();
 
-    let result = PRODUCTS.filter((item) => {
+    return PRODUCTS.filter((item) => {
       const matchesCategory = activeCategory === "Todas" || item.category === activeCategory;
       if (!matchesCategory) return false;
 
@@ -152,36 +151,39 @@
         if (!haystack.includes(query)) return false;
       }
 
-      if (priceFilter === "under-35000") return item.price <= 35000;
-      if (priceFilter === "35000-60000") return item.price > 35000 && item.price <= 60000;
-      if (priceFilter === "over-60000") return item.price > 60000;
       return true;
     });
-
-    if (priceFilter === "sort-asc") {
-      result = [...result].sort((a, b) => a.price - b.price);
-    } else if (priceFilter === "sort-desc") {
-      result = [...result].sort((a, b) => b.price - a.price);
-    }
-
-    return result;
   }
 
   function renderProducts() {
+    updateDirectWaButton();
     const items = getFilteredProducts();
     productGrid.innerHTML = "";
 
     catalogStatus.textContent =
       items.length === 1
-        ? "Mostrando 1 repuesto coincidente"
-        : `Mostrando ${items.length} repuestos en "${activeCategory}"`;
+        ? "Mostrando 1 repuesto destacado"
+        : `Mostrando ${items.length} repuestos destacados en "${activeCategory}" (si no ves el tuyo, consultanos por WhatsApp)`;
 
     if (items.length === 0) {
       const empty = document.createElement("div");
       empty.className = "product-empty";
+      const queryText = searchQuery.trim();
+      const emptyWaMessage = queryText
+        ? `Hola El Rey de los LCD, busco disponibilidad y precio para: ${queryText}.`
+        : "Hola El Rey de los LCD, consulto disponibilidad de un repuesto.";
+
       empty.innerHTML = `
-        <p><strong>No encontramos una placa con ese código o filtro.</strong></p>
-        <p>Tenemos más de 500 repuestos en depósito. Consultanos directo por WhatsApp indicando el modelo de tu TV.</p>
+        <p><strong>No está cargado en la vista rápida, pero tenemos +500 repuestos en depósito.</strong></p>
+        <p>Consultanos directo por WhatsApp indicando el código de placa o modelo de TV.</p>
+        <a
+          href="${buildWhatsAppUrl(emptyWaMessage)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="button button--whatsapp"
+        >
+          Consultar "${queryText || "repuesto"}" por WhatsApp
+        </a>
       `;
       productGrid.appendChild(empty);
       return;
@@ -205,7 +207,7 @@
         <h3 class="product-card__title">${item.title}</h3>
         <p class="product-card__model">Modelo compatible: <strong>${item.tvModel}</strong></p>
         <div class="product-card__meta">
-          <span class="product-card__price">${formatARS(item.price)}</span>
+          <span class="product-card__price">Precio: a consultar</span>
           <span class="product-card__stock">● ${item.stock}</span>
         </div>
         <a
@@ -249,11 +251,6 @@
 
   catalogSearch.addEventListener("input", (event) => {
     searchQuery = event.target.value;
-    renderProducts();
-  });
-
-  priceSelect.addEventListener("change", (event) => {
-    priceFilter = event.target.value;
     renderProducts();
   });
 

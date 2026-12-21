@@ -770,9 +770,16 @@ textarea {
 /* Catalog Controls */
 .catalog-controls {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
   gap: var(--space-4);
   margin-bottom: var(--space-4);
+}
+
+.catalog-controls__wa-btn {
+  width: auto;
+  padding-inline: var(--space-5);
+  min-height: 46px;
 }
 
 .catalog-controls__label {
@@ -944,10 +951,10 @@ textarea {
 }
 
 .product-card__price {
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
   font-weight: 700;
-  color: var(--color-brand-navy-900);
+  color: var(--color-brand-navy-800);
 }
 
 .product-card__stock {
@@ -964,6 +971,11 @@ textarea {
   border: 1px dashed var(--color-border-strong);
   border-radius: var(--radius-md);
   color: var(--color-text-secondary);
+}
+
+.product-empty .button--whatsapp {
+  width: auto;
+  margin-top: var(--space-4);
 }
 
 /* Contact Layout */
