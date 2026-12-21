@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Rey de los LCD | Servicio Técnico y Venta de Repuestos al Gremio</title>
+  <meta
+    name="description"
+    content="Servicio Técnico LCD, LED, Plasma, Proyectores, TV, Filmadoras y Monitores. Venta al gremio de placas Main, T-Con, Fuentes, Barras y Tiras LED en Morón, Buenos Aires."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="variables.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page">
+  <!-- Top utility bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__item">
+        <span class="topbar__badge">MORÓN · GBA OESTE</span>
+        <span>Gregoria Pérez 1089 (CP 1708)</span>
+      </div>
+      <div class="topbar__item topbar__item--right">
+        <span>Lunes de 09:00 a 19:00 hs</span>
+        <span class="topbar__divider" aria-hidden="true">|</span>
+        <a
+          class="topbar__link"
+          href="https://wa.me/5491165796507"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp: 11 6579-6507
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header & Navigation -->
+  <header class="header" id="inicio">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__brand" aria-label="El Rey de los LCD - Inicio">
+        <img
+          src="logo.png"
+          alt="Logo El Rey de los LCD"
+          class="header__logo"
+        />
+        <div class="header__brand-text">
+          <span class="header__title">El Rey de los LCD</span>
+          <span class="header__subtitle">Laboratorio Electrónico &amp; Repuestos</span>
+        </div>
+      </a>
+
+      <button
+        type="button"
+        class="header__toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="mainNav"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="header__toggle-line"></span>
+        <span class="header__toggle-line"></span>
+        <span class="header__toggle-line"></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#inicio" class="nav__link nav__link--active">Inicio</a>
+          </li>
+          <li class="nav__item">
+            <a href="#servicios" class="nav__link">Servicios</a>
+          </li>
+          <li class="nav__item nav__item--has-dropdown">
+            <a href="#productos" class="nav__link">
+              Productos
+              <span class="nav__caret" aria-hidden="true">▾</span>
+            </a>
+            <ul class="nav__dropdown" aria-label="Subcategorías de productos">
+              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Placas Main">Placas Main</button></li>
+              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Placas T con">Placas T con</button></li>
+              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Fuentes">Fuentes</button></li>
+              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Barras de Led">Barras de Led</button></li>
+              <li><button type="button" class="nav__dropdown-btn" data-category-jump="Tiras de Led">Tiras de Led</button></li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a href="#contacto" class="nav__link">Contacto</a>
+          </li>
+        </ul>
+        <a
+          href="#productos"
+          class="button button--gold button--sm nav__cta"
+        >
+          Buscar Placa / TV
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="hero__pulse" aria-hidden="true"></span>
+            +30 AÑOS DE EXPERIENCIA · VENTA AL GREMIO Y PÚBLICO
+          </div>
+          <h1 class="hero__title">
+            Servicio Técnico <span class="hero__highlight">LCD, LED, Plasma</span>, Proyectores, TV, Filmadoras y Monitores.
+          </h1>
+          <p class="hero__description">
+            Contamos con el mayor laboratorio de electrónica de la zona en Morón, equipado con herramientas de medición de avanzada y estaciones de soldado y desoldado traídas de EE. UU. Repuestos 100% originales y presupuestos sin cargo.
+          </p>
+
+          <!-- Quick Search Bar right in Hero -->
+          <form class="hero-search" id="heroSearchForm" role="search" aria-label="Buscar placa o modelo de TV">
+            <label for="heroSearchInput" class="sr-only">Código de placa o modelo de TV</label>
+            <input
+              id="heroSearchInput"
+              type="search"
+              class="hero-search__input"
+              placeholder="Ej: UN32J4000, 32m100digitun, 50PUD6654 o código de placa..."
+            />
+            <button type="submit" class="button button--gold hero-search__submit">
+              Buscar repuesto
+            </button>
+          </form>
+
+          <div class="hero__actions">
+            <a href="#servicios" class="button button--outline-light">
+              Necesito reparar mi TV
+            </a>
+            <a href="#productos" class="button button--ghost-light">
+              Ver catálogo al gremio →
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__card" aria-label="Resumen del laboratorio y trayectoria">
+          <div class="hero__logo-frame">
+            <img src="logo.png" alt="El Rey de los LCD" class="hero__logo-img" />
+          </div>
+          <dl class="hero__stats">
+            <div class="hero__stat">
+              <dt class="hero__stat-label">Trayectoria</dt>
+              <dd class="hero__stat-value">+30 años</dd>
+            </div>
+            <div class="hero__stat">
+              <dt class="hero__stat-label">MercadoLibre</dt>
+              <dd class="hero__stat-value">+500 publ.</dd>
+            </div>
+            <div class="hero__stat">
+              <dt class="hero__stat-label">Diagnóstico</dt>
+              <dd class="hero__stat-value">Sin cargo</dd>
+            </div>
+          </dl>
+          <div class="hero__brands">
+            <span class="hero__brands-label">Experiencia técnica oficial en marcas líderes:</span>
+            <ul class="hero__brand-tags">
+              <li class="hero__brand-tag">Philips</li>
+              <li class="hero__brand-tag">Sony</li>
+              <li class="hero__brand-tag">Pioneer</li>
+              <li class="hero__brand-tag">Hitachi</li>
+              <li class="hero__brand-tag">Samsung</li>
+              <li class="hero__brand-tag">LG</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Dual Path Services Section -->
+    <section class="section section--light" id="servicios">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__kicker">SERVICIOS Y ATENCIÓN</span>
+          <h2 class="section__title">¿En qué podemos ayudarte hoy?</h2>
+          <p class="section__subtitle">
+            Atendemos tanto a clientes particulares que necesitan recuperar su equipo como a colegas y técnicos del gremio que buscan placas probadas.
+          </p>
+        </header>
+
+        <div class="services-paths">
+          <!-- Path 1: End User -->
+          <article class="path-card path-card--repair">
+            <div class="path-card__header">
+              <span class="path-card__badge">PÚBLICO FINAL</span>
+              <h3 class="path-card__title">Necesito reparar mi TV o equipo</h3>
+            </div>
+            <p class="path-card__text">
+              Reparación especializada de TV LCD, LED, Plasma, Monitores LCD/LED, Proyectores y Filmadoras. Trabajamos con instrumental de medición de precisión y repuestos originales.
+            </p>
+            <ul class="path-card__list">
+              <li>Presupuestos sin cargo en nuestro laboratorio de Morón.</li>
+              <li>Estaciones de soldado y desoldado BGA traídas de EE. UU.</li>
+              <li>Repuestos 100% originales y diagnóstico transparente.</li>
+            </ul>
+            <div class="path-card__footer">
+              <a href="#contacto" class="button button--navy">
+                Solicitar presupuesto sin cargo
+              </a>
+            </div>
+          </article>
+
+          <!-- Path 2: Technicians / Guild -->
+          <article class="path-card path-card--parts">
+            <div class="path-card__header">
+              <span class="path-card__badge path-card__badge--gold">GREMIO Y TÉCNICOS</span>
+              <h3 class="path-card__title">Busco repuestos o placas</h3>
+            </div>
+            <p class="path-card__text">
+              Venta al gremio de placas Main, T-Con, Fuentes, Barras de LED y Tiras de LED. Más de 500 artículos publicados y +100 ventas concretadas bajo la cuenta <strong>ELREYDELOSLCD</strong>.
+            </p>
+            <ul class="path-card__list">
+              <li>Búsqueda rápida por código exacto de placa o modelo de TV.</li>
+              <li>Piezas revisadas en banco de pruebas antes de entregar.</li>
+              <li>Consulta directa por WhatsApp con código prearmado.</li>
+            </ul>
+            <div class="path-card__footer">
+              <a href="#productos" class="button button--gold">
+                Ir al buscador de placas
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Laboratory / About strip -->
+        <div class="lab-banner">
+          <div class="lab-banner__content">
+            <h3 class="lab-banner__title">Nosotros · Mayor laboratorio de electrónica de la zona</h3>
+            <p class="lab-banner__text">
+              Más de 30 años de experiencia como técnico de Philips, Sony, Pioneer, Hitachi, entre otras marcas. Tecnología de punta, trabajos al gremio y repuestos originales 100%.
+            </p>
+          </div>
+          <div class="lab-banner__metrics">
+            <div class="lab-banner__metric">
+              <span class="lab-banner__metric-num">100%</span>
+              <span class="lab-banner__metric-label">Repuestos originales</span>
+            </div>
+            <div class="lab-banner__metric">
+              <span class="lab-banner__metric-num">EE. UU.</span>
+              <span class="lab-banner__metric-label">Estaciones de soldado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog & Search Section -->
+    <section class="section" id="productos">
+      <div class="container">
+        <header class="section__header section__header--split">
+          <div>
+            <span class="section__kicker">CATÁLOGO DE PRODUCTOS</span>
+            <h2 class="section__title">Encontrá aquí el producto que estás buscando</h2>
+          </div>
+          <div class="ml-badge">
+            <span class="ml-badge__label">Cuenta MercadoLibre:</span>
+            <strong class="ml-badge__name">ELREYDELOSLCD</strong>
+            <span class="ml-badge__meta">+500 publicados · +100 ventas</span>
+          </div>
+        </header>
+
+        <!-- Guild / Sales Conditions Notice (from info.md) -->
+        <aside class="conditions-alert" aria-label="Condiciones de venta y gremio">
+          <div class="conditions-alert__icon" aria-hidden="true">!</div>
+          <div class="conditions-alert__body">
+            <h3 class="conditions-alert__title">Condiciones de venta al gremio y repuestos</h3>
+            <p class="conditions-alert__text">
+              Todos nuestros repuestos son probados en laboratorio. Como suelen ser piezas únicas recuperadas o específicas por versión de panel, <strong>verificá siempre el código de placa, conectores y foto</strong> antes de encargar. Retiro en Morón o envíos coordinados por WhatsApp.
+            </p>
+          </div>
+        </aside>
+
+        <!-- Filter & Search Controls -->
+        <div class="catalog-controls">
+          <div class="catalog-controls__search-wrap">
+            <label for="catalogSearch" class="catalog-controls__label">Buscar por código de placa o modelo de TV</label>
+            <input
+              id="catalogSearch"
+              type="search"
+              class="catalog-controls__input"
+              placeholder="Ej: UN32J4000, BN41, 32m100digitun, 50pud6654/77..."
+            />
+          </div>
+
+          <div class="catalog-controls__price-wrap">
+            <label for="priceFilter" class="catalog-controls__label">Filtro por precio</label>
+            <select id="priceFilter" class="catalog-controls__select">
+              <option value="all">Todos los precios</option>
+              <option value="under-35000">Hasta $35.000</option>
+              <option value="35000-60000">$35.000 a $60.000</option>
+              <option value="over-60000">Más de $60.000</option>
+              <option value="sort-asc">Ordenar: Menor a mayor</option>
+              <option value="sort-desc">Ordenar: Mayor a menor</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs" role="tablist" aria-label="Categorías de repuestos">
+          <button type="button" class="category-tabs__btn category-tabs__btn--active" data-category="Todas" role="tab" aria-selected="true">
+            Todas
+          </button>
+          <button type="button" class="category-tabs__btn" data-category="Placas Main" role="tab" aria-selected="false">
+            Placas Main
+          </button>
+          <button type="button" class="category-tabs__btn" data-category="Placas T con" role="tab" aria-selected="false">
+            Placas T con
+          </button>
+          <button type="button" class="category-tabs__btn" data-category="Fuentes" role="tab" aria-selected="false">
+            Fuentes
+          </button>
+          <button type="button" class="category-tabs__btn" data-category="Barras de Led" role="tab" aria-selected="false">
+            Barras de Led
+          </button>
+          <button type="button" class="category-tabs__btn" data-category="Tiras de Led" role="tab" aria-selected="false">
+            Tiras de Led
+          </button>
+        </div>
+
+        <div class="catalog-status" id="catalogStatus" aria-live="polite">
+          Mostrando todos los repuestos disponibles
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section section--dark" id="contacto">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <span class="section__kicker section__kicker--gold">CONTACTO Y UBICACIÓN</span>
+          <h2 class="section__title section__title--inverse">Consultanos por placas, reparaciones o presupuestos</h2>
+          <p class="contact-info__lead">
+            Podés realizarnos cualquier consulta sobre placas, reparaciones o solicitarnos un presupuesto sin cargo acercándote al laboratorio o escribiéndonos directamente.
+          </p>
+
+          <dl class="contact-list">
+            <div class="contact-list__item">
+              <dt class="contact-list__term">Dirección del laboratorio</dt>
+              <dd class="contact-list__desc">
+                Gregoria Pérez 1089, CP 1708, Morón, Provincia de Buenos Aires
+                <span class="contact-list__coords">GPS: -34.68287, -58.63337</span>
+              </dd>
+            </div>
+            <div class="contact-list__item">
+              <dt class="contact-list__term">Horarios de atención</dt>
+              <dd class="contact-list__desc">Lunes de 09:00 a 19:00 hs <span class="contact-list__note">(editable según días de apertura actual)</span></dd>
+            </div>
+            <div class="contact-list__item">
+              <dt class="contact-list__term">Teléfono / WhatsApp</dt>
+              <dd class="contact-list__desc">
+                <a
+                  href="https://wa.me/5491165796507"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-list__link"
+                >
+                  011 15-6579-6507
+                </a>
+                <span class="contact-list__note">(WhatsApp y llamadas directas)</span>
+              </dd>
+            </div>
+            <div class="contact-list__item">
+              <dt class="contact-list__term">Redes sociales (@elreydeloslcd)</dt>
+              <dd class="contact-list__desc">
+                <div class="social-links">
+                  <a
+                    href="https://www.facebook.com/elreydeloslcd"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-links__item"
+                  >
+                    Facebook
+                  </a>
+                  <a
+                    href="https://www.instagram.com/elreydeloslcd"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-links__item"
+                  >
+                    Instagram
+                  </a>
+                  <a
+                    href="https://www.youtube.com/@elreydeloslcd"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-links__item"
+                  >
+                    YouTube
+                  </a>
+                  <a
+                    href="https://www.tiktok.com/@elreydeloslcd"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-links__item"
+                  >
+                    TikTok
+                  </a>
+                </div>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="contact-info__map-actions">
+            <a
+              href="https://wa.me/5491165796507"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button--whatsapp contact-info__wa-btn"
+            >
+              Escribir por WhatsApp
+            </a>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=-34.68287,-58.63337"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button--gold"
+            >
+              Abrir en Google Maps
+            </a>
+            <a
+              href="#productos"
+              class="button button--outline-light"
+            >
+              Consultar por una placa
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3 class="contact-form__title">Enviar consulta rápida</h3>
+          <p class="contact-form__subtitle">Indicá el modelo de tu TV o el código impreso en la placa para agilizar la respuesta.</p>
+
+          <div class="contact-form__field">
+            <label for="contactName" class="contact-form__label">Nombre / Taller</label>
+            <input id="contactName" name="name" type="text" class="contact-form__input" placeholder="Ej: Carlos Gómez / Taller Oeste" required />
+          </div>
+
+          <div class="contact-form__row">
+            <div class="contact-form__field">
+              <label for="contactType" class="contact-form__label">Tipo de consulta</label>
+              <select id="contactType" name="type" class="contact-form__input">
+                <option value="Reparación de equipo">Reparación de TV / Equipo</option>
+                <option value="Compra de repuesto (Gremio)">Compra de placa / repuesto (Gremio)</option>
+                <option value="Presupuesto sin cargo">Presupuesto sin cargo</option>
+              </select>
+            </div>
+            <div class="contact-form__field">
+              <label for="contactModel" class="contact-form__label">Modelo TV o Código de placa</label>
+              <input id="contactModel" name="model" type="text" class="contact-form__input" placeholder="Ej: Samsung UN32J4000" required />
+            </div>
+          </div>
+
+          <div class="contact-form__field">
+            <label for="contactMessage" class="contact-form__label">Falla o detalle de la consulta</label>
+            <textarea id="contactMessage" name="message" rows="4" class="contact-form__input contact-form__textarea" placeholder="Contanos qué falla presenta o qué placa necesitás..." required></textarea>
+          </div>
+
+          <button type="submit" class="button button--gold contact-form__submit">
+            Preparar consulta por WhatsApp
+          </button>
+
+          <p class="contact-form__feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="logo.png" alt="El Rey de los LCD" class="footer__logo" />
+        <div>
+          <strong class="footer__title">El Rey de los LCD</strong>
+          <p class="footer__copy">Servicio Técnico LCD, LED, Plasma, Proyectores, TV, Filmadoras y Monitores. Gregoria Pérez 1089, Morón.</p>
+        </div>
+      </div>
+      <nav class="footer__nav" aria-label="Enlaces del pie de página">
+        <a href="#inicio" class="footer__link">Inicio</a>
+        <a href="#servicios" class="footer__link">Servicios</a>
+        <a href="#productos" class="footer__link">Productos</a>
+        <a href="#contacto" class="footer__link">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
