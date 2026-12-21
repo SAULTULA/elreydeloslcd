@@ -120,8 +120,6 @@
   const directWaLookup = document.getElementById("directWaLookup");
   const categoryButtons = document.querySelectorAll("[data-category]");
   const dropdownCategoryButtons = document.querySelectorAll("[data-category-jump]");
-  const heroSearchForm = document.getElementById("heroSearchForm");
-  const heroSearchInput = document.getElementById("heroSearchInput");
   const navToggle = document.getElementById("navToggle");
   const mainNav = document.getElementById("mainNav");
   const contactForm = document.getElementById("contactForm");
@@ -252,14 +250,6 @@
   catalogSearch.addEventListener("input", (event) => {
     searchQuery = event.target.value;
     renderProducts();
-  });
-
-  heroSearchForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    searchQuery = heroSearchInput.value;
-    catalogSearch.value = searchQuery;
-    setCategory("Todas");
-    document.getElementById("productos").scrollIntoView({ behavior: "smooth" });
   });
 
   navToggle.addEventListener("click", () => {

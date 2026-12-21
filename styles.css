@@ -402,32 +402,6 @@ textarea {
   margin-bottom: var(--space-5);
 }
 
-/* Hero Quick Search */
-.hero-search {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  background-color: rgba(255, 255, 255, 0.09);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  padding: var(--space-2);
-  border-radius: var(--radius-md);
-  margin-bottom: var(--space-5);
-}
-
-.hero-search__input {
-  flex: 1 1 240px;
-  background-color: var(--color-surface-white);
-  color: var(--color-text-primary);
-  border: 0;
-  border-radius: var(--radius-sm);
-  padding: 0.8rem 1rem;
-  font-size: var(--text-sm);
-}
-
-.hero-search__input::placeholder {
-  color: var(--color-text-muted);
-}
-
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
